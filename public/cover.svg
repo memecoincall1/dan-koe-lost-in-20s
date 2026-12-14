@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Một người đứng trước nhiều con đường chưa có tên">
+  <rect width="1200" height="630" fill="#14110f"/>
+  <circle cx="600" cy="120" r="70" fill="#e08a5e" opacity="0.9"/>
+  <g fill="none" stroke="#e8e4dd" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M600 630 L600 430"/>
+    <path d="M600 430 C600 380 420 360 300 250"/>
+    <path d="M600 430 C600 380 780 360 900 250"/>
+    <path d="M600 430 C600 360 600 330 600 250"/>
+    <path d="M300 250 C270 210 250 180 200 160" stroke-dasharray="2 12"/>
+    <path d="M900 250 C930 210 950 180 1000 160" stroke-dasharray="2 12"/>
+    <path d="M600 250 C600 220 590 200 560 190" stroke-dasharray="2 12"/>
+  </g>
+  <g fill="#e8e4dd">
+    <circle cx="600" cy="410" r="12"/>
+    <rect x="590" y="418" width="20" height="38" rx="8"/>
+  </g>
+  <g fill="#e08a5e" opacity="0.8">
+    <circle cx="300" cy="250" r="6"/>
+    <circle cx="900" cy="250" r="6"/>
+    <circle cx="600" cy="250" r="6"/>
+  </g>
+  <g fill="#e8e4dd" opacity="0.5">
+    <circle cx="140" cy="90" r="2"/><circle cx="320" cy="60" r="2"/><circle cx="1010" cy="80" r="2"/>
+    <circle cx="1100" cy="180" r="2"/><circle cx="90" cy="300" r="2"/><circle cx="1130" cy="400" r="2"/>
+  </g>
+</svg>
